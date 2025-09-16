@@ -1,2 +1,3 @@
 # SistemaSonyc
-Mi primer repositorio de Practica.
+Omar Cabello
+APSTI
